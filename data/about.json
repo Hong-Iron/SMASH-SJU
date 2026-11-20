@@ -1,0 +1,34 @@
+{
+ "region": "경기 광주시 역동",
+ "nameEn": "Seoul Jangsin University",
+ "added": "2026-11-01T02:27",
+ "rank": 310,
+ "total": 337,
+ "nearby": [
+  {
+   "code": "ICTPOLY",
+   "campus": "ICT폴리텍대학",
+   "km": 1.4
+  },
+  {
+   "code": "SHINGU",
+   "campus": "신구대학교",
+   "km": 8.1
+  },
+  {
+   "code": "HUFS-GLOBAL",
+   "campus": "한국외국어대학교 글로벌캠퍼스",
+   "km": 8.3
+  },
+  {
+   "code": "EULJI",
+   "campus": "을지대학교 성남캠퍼스",
+   "km": 9.1
+  },
+  {
+   "code": "GACHON",
+   "campus": "가천대학교 글로벌캠퍼스",
+   "km": 11.2
+  }
+ ]
+}
